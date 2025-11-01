@@ -1,0 +1,32 @@
+import 'package:flutter/material.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:hooks_riverpod/legacy.dart';
+import 'package:kisaan_dost/src/core/utils/buffers.dart';
+import 'package:kisaan_dost/src/modules/authentication/presentation/screens/home_screen.dart';
+
+final dashboardController = ChangeNotifierProvider.autoDispose(
+  (ref) => DashboardProvider(),
+);
+
+class DashboardProvider extends ChangeNotifier with Buffers {
+  int selectedIndex = 0;
+
+  List<Widget> dashboardScreens = <Widget>[
+    const HomeScreen(),
+    const HomeScreen(),
+    const HomeScreen(),
+    // const AttendantScreen(),
+    // const TasksScreen(),
+    // const ExpenseScreen(),
+    // const LeaveScreen(),
+  ];
+
+  void onItemTapped(int index) {
+    selectedIndex = index;
+    notifyListeners();
+  }
+
+  bool isSelected(int index) {
+    return selectedIndex == index;
+  }
+}

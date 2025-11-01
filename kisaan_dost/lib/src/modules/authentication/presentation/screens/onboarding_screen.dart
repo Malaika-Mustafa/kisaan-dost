@@ -79,7 +79,7 @@ class OnboardingScreen extends HookConsumerWidget {
                     child: ElevatedButton(
                       onPressed: () {
                         if (onboarding.isLastPage) {
-                          AppRouterGo.pushReplacement(homeScreen);
+                          AppRouterGo.pushReplacement(dashboard);
                         } else {
                           onboarding.nextPage();
                         }

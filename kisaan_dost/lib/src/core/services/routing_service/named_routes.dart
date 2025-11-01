@@ -3,6 +3,7 @@ import 'package:kisaan_dost/src/core/utils/app_exports.dart';
 import 'package:kisaan_dost/src/modules/authentication/presentation/screens/home_screen.dart';
 import 'package:kisaan_dost/src/modules/authentication/presentation/screens/language_selection_screen.dart';
 import 'package:kisaan_dost/src/modules/authentication/presentation/screens/onboarding_screen.dart';
+import 'package:kisaan_dost/src/modules/dashboard/presentation/screens/dashboard_screen.dart';
 
 class AppRouterGo {
   static BuildContext get context =>
@@ -23,9 +24,9 @@ class AppRouterGo {
         },
       ),
       GoRoute(
-        path: homeScreen,
+        path: dashboard,
         builder: (context, state) {
-          return const HomeScreen();
+          return const DashboardScreen();
         },
       ),
     ],
