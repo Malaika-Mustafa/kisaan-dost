@@ -8,6 +8,8 @@ export 'package:flutter/services.dart';
 export 'package:flutter_hooks/flutter_hooks.dart';
 export 'package:hooks_riverpod/hooks_riverpod.dart';
 export 'package:flutter_screenutil/flutter_screenutil.dart';
+export 'package:flutter_localizations/flutter_localizations.dart';
+export 'package:shared_preferences/shared_preferences.dart';
 
 // THEME EXPORTS
 export 'package:kisaan_dost/src/core/theme/app_theme.dart';
