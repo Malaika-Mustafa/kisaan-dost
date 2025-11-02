@@ -5,7 +5,7 @@ import 'package:kisaan_dost/src/modules/dashboard/presentation/providers/dashboa
 Widget buildNavIcon({
   required int index,
   required IconData selectedIcon,
-  required IconData unselectedIcon,
+
   required WidgetRef ref,
 }) {
   final dashboard = ref.watch(dashboardController);
@@ -19,7 +19,7 @@ Widget buildNavIcon({
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 250),
         curve: Curves.easeInOut,
-        padding: const EdgeInsets.only(top: 6, bottom: 4), // ✅ tighter layout
+        padding: const EdgeInsets.only(top: 6, bottom: 4),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -28,9 +28,9 @@ Widget buildNavIcon({
               curve: Curves.easeInOut,
               margin: const EdgeInsets.only(bottom: 2),
               child: Icon(
-                isSelected ? selectedIcon : unselectedIcon,
+                selectedIcon,
                 color: isSelected ? Colors.green.shade700 : Colors.grey,
-                size: isSelected ? 26 : 24, // ✅ slightly smaller difference
+                size: isSelected ? 26 : 24,
               ),
             ),
             Text(
@@ -52,15 +52,13 @@ Widget buildNavIcon({
 String _getLabel(int index) {
   switch (index) {
     case 0:
-      return "آپ";
+      return "لین دین";
     case 1:
       return "کمیونٹی";
     case 2:
-      return "درج کریں";
-    case 3:
       return "آپ کی فصلیں";
-    case 4:
-      return "پروفائل";
+    case 3:
+      return "موسم";
     default:
       return "";
   }

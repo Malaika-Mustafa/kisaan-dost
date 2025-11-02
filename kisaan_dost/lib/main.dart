@@ -1,15 +1,8 @@
 import 'package:kisaan_dost/src/core/utils/app_exports.dart';
-import 'package:kisaan_dost/l10n/S.dart';
-import 'package:kisaan_dost/src/core/providers/locale_provider.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  // Make sure Urdu is always selected
-  final prefs = await SharedPreferences.getInstance();
-  await prefs.setString('languageCode', 'ur');
-  //final prefs = await SharedPreferences.getInstance();
 
-  //final localeCode = prefs.getString('languageCode') ?? 'en';
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
       statusBarColor: Colors.transparent,
@@ -42,15 +35,15 @@ class MyApp extends ConsumerWidget with AppSize {
       builder: (_, __) {
         return MaterialApp.router(
           locale: const Locale('ur'), // force Urdu
-          supportedLocales: const [Locale('ur')], // only Urdu supported
+          // supportedLocales: const [Locale('ur')], // only Urdu supported
           // locale: locale,
           // supportedLocales: S.supportedLocales,
-          localizationsDelegates: const [
-            S.delegate,
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
-          ],
+          // localizationsDelegates: const [
+          //   S.delegate,
+          //   GlobalMaterialLocalizations.delegate,
+          //   GlobalWidgetsLocalizations.delegate,
+          //   GlobalCupertinoLocalizations.delegate,
+          // ],
           debugShowCheckedModeBanner: false,
           routerConfig: AppRouterGo.appRouter,
           title: AppStrings.kisaanDost,
@@ -60,7 +53,7 @@ class MyApp extends ConsumerWidget with AppSize {
                 context,
               ).copyWith(textScaler: TextScaler.noScaling),
               child: Directionality(
-                textDirection: TextDirection.rtl, //Urdu is right-to-left
+                textDirection: TextDirection.rtl,
                 child: child!,
               ),
             );

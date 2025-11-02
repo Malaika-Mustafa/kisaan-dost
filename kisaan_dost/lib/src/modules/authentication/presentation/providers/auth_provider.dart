@@ -1,9 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:hooks_riverpod/legacy.dart';
-import 'package:kisaan_dost/src/core/handlers/auth_handler.dart';
-import 'package:kisaan_dost/src/core/services/routing_service/app_routes.dart';
-import 'package:kisaan_dost/src/core/services/routing_service/named_routes.dart';
 
 final authenticationProvider = ChangeNotifierProvider.autoDispose(
   (ref) => AuthenticationProvider(),
@@ -17,28 +13,17 @@ class AuthenticationProvider extends ChangeNotifier
 
   final List<Map<String, dynamic>> pages = [
     {
-      "image": 'assets/images/onboard_1.svg',
+      "image": 'assets/images/farming-advice.jpg',
       "title": 'کاشتکاری کے لیے مفید مشورے',
-      "subtitle":
-          'Make Smart Decisions! Set clear timelines for projects and celebrate your achievements!',
     },
     {
-      "image": 'assets/images/onboard_2.svg',
+      "image": 'assets/images/farming-community.jpg',
       "title": 'کاشتکار کمیونٹی کے لیے معاون',
-      "subtitle":
-          'Stay Balanced! Track your workload and maintain a healthy stress level with ease.',
     },
+
     {
-      "image": 'assets/images/onboard_3.svg',
-      "title": 'مصنوعات کے بہترین سودے',
-      "subtitle":
-          'Your Journey Starts Here! Earn achievement badges as you conquer your tasks. Let’s get started!',
-    },
-    {
-      "image": 'assets/images/onboard_4.svg',
-      "title": 'بیماریوں کی فوری تشخیصs',
-      "subtitle":
-          'Increase your work management & career development radically',
+      "image": 'assets/images/crop-disease.jpg',
+      "title": 'بیماریوں کی فوری تشخیص',
     },
   ];
 

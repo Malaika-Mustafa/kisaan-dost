@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:kisaan_dost/src/modules/dashboard/presentation/providers/dashboard_provider.dart';
 import 'package:kisaan_dost/src/modules/dashboard/presentation/widgets/build_nav_icon.dart';
@@ -17,27 +18,32 @@ class DashboardScreen extends ConsumerWidget {
         shape: const CircularNotchedRectangle(),
         notchMargin: 8,
         child: SizedBox(
-          height: 60, // ✅ fixed height to prevent overflow
+          height: 60,
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
               buildNavIcon(
                 index: 0,
-                selectedIcon: Icons.person,
-                unselectedIcon: Icons.person_outline,
+                selectedIcon: FontAwesomeIcons.user,
+
                 ref: ref,
               ),
               buildNavIcon(
                 index: 1,
-                selectedIcon: Icons.groups,
-                unselectedIcon: Icons.groups_outlined,
+                selectedIcon: FontAwesomeIcons.userGroup,
+
                 ref: ref,
               ),
-              //const SizedBox(width: 50), // space for FAB
+
               buildNavIcon(
                 index: 2,
-                selectedIcon: Icons.agriculture,
-                unselectedIcon: Icons.agriculture_outlined,
+                selectedIcon: FontAwesomeIcons.leaf,
+                ref: ref,
+              ),
+
+              buildNavIcon(
+                index: 3,
+                selectedIcon: FontAwesomeIcons.cloud,
                 ref: ref,
               ),
             ],
@@ -45,18 +51,6 @@ class DashboardScreen extends ConsumerWidget {
         ),
       ),
 
-      // floatingActionButton: FloatingActionButton(
-      //   backgroundColor: Colors.green.shade700,
-      //   elevation: 3,
-      //   shape: const CircleBorder(),
-      //   onPressed: () => dashboard.onItemTapped(2),
-      //   child: Icon(
-      //     dashboard.selectedIndex == 2 ? Icons.add : Icons.add_outlined,
-      //     color: Colors.white,
-      //     size: 30,
-      //   ),
-      // ),
-      // floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
       body: dashboard.dashboardScreens[dashboard.selectedIndex],
     );
   }

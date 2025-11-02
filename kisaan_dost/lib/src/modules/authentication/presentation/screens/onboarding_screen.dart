@@ -37,6 +37,7 @@ class OnboardingScreen extends HookConsumerWidget {
             children: [
               Expanded(
                 child: PageView.builder(
+                  reverse: true,
                   itemCount: onboarding.pages.length,
                   controller: onboarding.pageController,
                   onPageChanged: onboarding.setPage,
@@ -46,27 +47,20 @@ class OnboardingScreen extends HookConsumerWidget {
                     children: [
                       Image.asset(
                         onboarding.pages[index]['image'],
-                        height: 350.h,
+                        height: 450.h,
+                        fit: BoxFit.contain,
                       ),
                       SizedBox(height: 30.h),
                       Text(
                         onboarding.pages[index]['title'],
                         style: TextStyle(
                           fontWeight: FontWeight.w700,
+                          color: AppColors.primaryGreen,
                           fontSize: 24.sp,
                         ),
                         textAlign: TextAlign.center,
                       ),
                       SizedBox(height: 12.h),
-                      Text(
-                        onboarding.pages[index]['subtitle'],
-                        style: TextStyle(
-                          fontWeight: FontWeight.w500,
-                          color: AppColors.primaryGreen,
-                          fontSize: 16.sp,
-                        ),
-                        textAlign: TextAlign.center,
-                      ),
                     ],
                   ),
                 ),
@@ -85,7 +79,7 @@ class OnboardingScreen extends HookConsumerWidget {
                         }
                       },
                       style: ElevatedButton.styleFrom(
-                        backgroundColor: AppColors.primaryGreen,
+                        backgroundColor: AppColors.secondaryGreen,
                         minimumSize: Size(double.infinity, 50.h),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(10.r),
@@ -105,7 +99,9 @@ class OnboardingScreen extends HookConsumerWidget {
                   SizedBox(
                     width: double.infinity,
                     child: OutlinedButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        AppRouterGo.pushReplacement(dashboard);
+                      },
                       //  async {
                       //   final isLoggedIn = await AuthHandler.ref.isLoggedIn;
                       //   if (isLoggedIn) {

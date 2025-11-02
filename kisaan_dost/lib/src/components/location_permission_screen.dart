@@ -37,13 +37,13 @@ class LocationPermissionScreen extends StatelessWidget {
               const Icon(Icons.location_on, size: 100, color: Colors.green),
               const SizedBox(height: 20),
               const Text(
-                "📍 مقام کی اجازت درکار ہے",
+                " مقام کی اجازت درکار ہے",
                 style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
                 textDirection: TextDirection.rtl,
               ),
               const SizedBox(height: 12),
               const Text(
-                "ایپ کو آپ کے علاقے کا درست موسم دکھانے کے لیے مقام کی ضرورت ہے۔",
+                "آپ کو مقامی مواد فراہم کرنے کے لیے، کسان دوست کو آپ کے ڈیوائس کے محل وقوع تک رسائی درکار ہے۔",
                 textAlign: TextAlign.center,
                 textDirection: TextDirection.rtl,
                 style: TextStyle(fontSize: 16),

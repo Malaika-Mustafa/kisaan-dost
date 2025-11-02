@@ -32,6 +32,7 @@ class CropAnalysisNotifier
       final result = await useCase(image, question);
       state = AsyncValue.data(result);
     } catch (e, st) {
+      print('❌ analyzeCrop() failed: $e');
       state = AsyncValue.error(e, st);
     }
   }
