@@ -18,6 +18,7 @@ export 'package:kisaan_dost/src/core/theme/theme_styles.dart';
 export 'package:kisaan_dost/src/core/utils/app_strings.dart';
 export 'package:kisaan_dost/src/core/utils/app_assets.dart';
 export 'package:kisaan_dost/src/core/utils/app_size.dart';
+export 'package:kisaan_dost/src/core/exceptions/exceptions.dart';
 
 //SERVICES EXPORTS
 export 'package:kisaan_dost/src/core/services/routing_service/named_routes.dart';

@@ -3,6 +3,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:hooks_riverpod/legacy.dart';
 import 'package:kisaan_dost/src/core/utils/buffers.dart';
 import 'package:kisaan_dost/src/modules/authentication/presentation/screens/home_screen.dart';
+import 'package:kisaan_dost/src/modules/crop_analysis/presentation/screens/crop_analysis_screen.dart';
 
 final dashboardController = ChangeNotifierProvider.autoDispose(
   (ref) => DashboardProvider(),
@@ -13,7 +14,7 @@ class DashboardProvider extends ChangeNotifier with Buffers {
 
   List<Widget> dashboardScreens = <Widget>[
     const HomeScreen(),
-    const HomeScreen(),
+    const CropAnalysisScreen(),
     const HomeScreen(),
     // const AttendantScreen(),
     // const TasksScreen(),
