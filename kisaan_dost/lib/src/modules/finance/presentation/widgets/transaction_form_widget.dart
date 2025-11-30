@@ -104,6 +104,7 @@ class _TransactionFormWidgetState extends ConsumerState<TransactionFormWidget> {
                       date: date,
                     );
                     controller.addNewTransaction(transaction);
+                    debugPrint('_______________________%%%%%%%%%%%%%%%%%%%%%');
                     Navigator.pop(context);
                   },
                 ),

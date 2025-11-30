@@ -145,7 +145,8 @@ class _WeatherPageState extends ConsumerState<WeatherPage> {
                   }
                   return _WeatherContent(
                     weather: weather,
-                    city: _cityController.text.trim(),
+                    city: weather.location,
+                    // _cityController.text.trim(),
                   );
                 },
                 loading: () => const Center(child: CircularProgressIndicator()),

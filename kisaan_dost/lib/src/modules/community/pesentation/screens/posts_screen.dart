@@ -93,7 +93,7 @@ class CommunityPostsScreen extends ConsumerWidget {
                               height: 180,
                               fit: BoxFit.cover,
                               errorBuilder: (_, __, ___) => Image.asset(
-                                'assets/images/placeholder.png',
+                                'assets/images/app-logo.jpeg',
                                 width: double.infinity,
                                 height: 180,
                                 fit: BoxFit.cover,

@@ -15,5 +15,5 @@ class ApiRoutes {
   static const String reactPost = '/posts/';
 
   static const String financeBaseUrl =
-      'https://web-production-c379.up.railway.app/finance';
+      'https://web-production-c379.up.railway.app/finance/';
 }
